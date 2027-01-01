@@ -1,0 +1,6 @@
+{
+  "name": "Video Merger",
+  "description": "Modern dark-mode Android video editor to select, arrange, trim, mix background music, and merge multiple video clips into MP4 up to 4K 60fps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
